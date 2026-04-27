@@ -1,0 +1,4 @@
+  content: "join"; position: absolute; font-family: var(--serif); font-style: italic;
+  font-size: 50vw; line-height: 1; color: var(--green); opacity: 0.04;
+  top: 50%; left: 50%; transform: translate(-50%, -50%);
+  pointer-events: none; z-index: 0; letter-spacing: -0.05em;
